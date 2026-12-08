@@ -1,0 +1,6 @@
+project: savantenvs/SoftHSMv2
+target: unwrap
+cmds:
+  - cmd: /mayhem/fuzz_unwrap
+    libfuzzer: true
+    timeout: 10

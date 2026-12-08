@@ -1,0 +1,6 @@
+project: savantenvs/SoftHSMv2
+target: objects
+cmds:
+  - cmd: /mayhem/fuzz_objects
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/SoftHSMv2
+target: objectfile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/objectfile/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_objectfile
+    libfuzzer: true
+    timeout: 10

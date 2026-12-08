@@ -1,0 +1,8 @@
+project: savantenvs/SoftHSMv2
+target: dump-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dump-file/testsuite
+cmds:
+  - cmd: /mayhem/softhsm2-dump-file @@
+    timeout: 10

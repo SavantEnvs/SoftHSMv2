@@ -1,0 +1,6 @@
+project: savantenvs/SoftHSMv2
+target: signverify
+cmds:
+  - cmd: /mayhem/fuzz_signverify
+    libfuzzer: true
+    timeout: 10

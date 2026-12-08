@@ -1,0 +1,6 @@
+project: savantenvs/SoftHSMv2
+target: encdec
+cmds:
+  - cmd: /mayhem/fuzz_encdec
+    libfuzzer: true
+    timeout: 10

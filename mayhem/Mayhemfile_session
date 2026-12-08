@@ -1,0 +1,6 @@
+project: savantenvs/SoftHSMv2
+target: session
+cmds:
+  - cmd: /mayhem/fuzz_session
+    libfuzzer: true
+    timeout: 10

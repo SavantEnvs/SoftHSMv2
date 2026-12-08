@@ -1,0 +1,8 @@
+project: savantenvs/SoftHSMv2
+target: keyconv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/keyconv/testsuite
+cmds:
+  - cmd: /mayhem/softhsm2-keyconv --in @@ --out out.pem
+    timeout: 10
