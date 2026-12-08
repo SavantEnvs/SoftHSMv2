@@ -1,0 +1,6 @@
+project: savantenvs/SoftHSMv2
+target: derive
+cmds:
+  - cmd: /mayhem/fuzz_derive
+    libfuzzer: true
+    timeout: 10
